@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="eu">
+<head>
+    <meta charset="UTF-8">
+    <title>JavaScript probak</title>
+</head>
+<body>
+    <p id="mezua">Hasierako testua</p>
+
+    <script>
+        let izena;
+        console.log("Sartu zure izena:")
+        izena=prompt("Sartu zure izena:");
+        window.alert('Kaixo, '+izena);
+        let zenbaki1;
+        let zenbaki2;
+        let zenbaki3;
+        console.log(zenbaki1+zenbaki2+zenbaki3);
+        let zenb1="3";
+        let zenb2="7";
+        let bider= zenb1*zenb2;
+        console.log(bider);
+        let senbaki;
+        senbaki=prompt("Sartu zenbaki bat");
+        console.log(senbaki%3);
+        zenbaki1=Number(prompt("Sartu lehen nota"));
+        zenbaki2=Number(prompt("Sartu bigarren nota"));
+        zenbaki3=Number(prompt("Sartu hirugarren nota"));
+        let zenbaki4;
+        zenbaki4=Number(prompt("Sartu leugarren zenbakia"));
+        let baturak;
+        baturak=(zenbaki1+zenbaki2+zenbaki3+zenbaki4)/4;
+        console.log("Batazbestekoa: "+baturak);
+        function batura(a,b){
+            return a+b;
+        }
+        let a=Number(prompt("Sartu zenbaki bat"));
+        let b=Number(prompt("Sartu beste zenbaki bat"));
+        let c=batura(a,b);
+        console.log(c);
+        function agurtu(izena){
+            console.log("Kaixo, "+izena);
+        }
+        agurtu("Ane");
+    </script>
+</body>
+</html>

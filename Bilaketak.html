@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+    <body>
+        <h1 id="izenburua">Kaixo</h1>
+        <p class="gorria">Lehen paragraafoa</p>
+        <p>Bigarren paragrafoa</p>
+        <p>Hirugarren paragrafoa</p>
+        <p class="gorria">Laugarren paragrafoa</p>
+        <h1 id="izenburu2">Nire webgunea</h1>
+        <p class="testua">Lehenengo testua</p>
+        <p class="testua">Bigarren testua</p>
+        <p>Hirugarren testua</p>
+        <button id="botoia">Sakatu nazazu</button>
+        <p id="demo"></p>
+        <button id="bokoia">Sakatu izenburua aldatzeko</button>
+        <script>
+            const element= document.getElementById("izenburua");
+            console.log(element.innerHTML);
+            const p = document.querySelectorAll("p");
+            const gorri = document.querySelectorAll(".gorria");
+            for(let i=0;i<p.length;i++){
+                console.log(p[i].innerHTML);
+            }
+            console.log(p.length);
+            console.log("Gorria elemetua duten parrafoak:");
+            for(let i=0;i<gorri.length;i++){
+                console.log(gorri[i].innerHTML);
+            }
+            console.log("Gorria klasea duten elementu kopurua: "+gorri.length);
+            const izenburu2= document.getElementById("izenburu2");
+            const testu1 = document.querySelector("testua");
+            const testua = document.querySelectorAll("testua");
+            document.getElementById("botoia").addEventListener("click",function(){
+                document.getElementById("demo").innerHTML="Eskerrikasko sakatzeagatik";
+            })
+            document.getElementById("bokoia").addEventListener("click", function(){
+                document.getElementById("izenburua").innerHTML="IZENBURUA";
+            })
+            
+        </script>
+    </body>
+</html>
