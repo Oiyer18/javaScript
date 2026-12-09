@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="eu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Galdetegia</title>
+</head>
+<body>
+    <form id="galdetegia">
+        <label for="izena">Izena:</label>
+        <input type="text" id="izena" name="izena">
+        <label for="baldintzak">
+            <input type="checkbox" id="baldintzak" name="baldintzak">
+            Baldintzak onartzen ditut
+        </label>
+        <button id="bidali" type="submit">Bidali</button>
+        <button type="button" id="konprobatu">Konprobatu</button>
+        
+    </form>
+    <script>
+    const botoia = document.getElementById('konprobatu');
+    botoia.addEventListener('click', () =>{
+     const baldintzak = document.getElementById('baldintzak').checked;
+        let izena =  document.getElementById('izena').value;
+        console.log(izena);
+        if(baldintzak){
+            console.log('checked')
+        }else{
+            console.log('unchecked')
+        }
+    });      
+    </script>
+</body>
+</html>
