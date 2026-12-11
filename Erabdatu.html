@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+    <body>
+        <form action="" method="sad">
+            <lable for="izena">Izena:</lable>
+        <input type="text" required name="izena" id="izena"><br><br>
+        <lable for="adina">Adina: </lable>
+        <input type="number" name="adina" id="adina" required><br><br>
+        <lable for="herria">Herria:</lable>
+        <select name="herria" id="herria">
+            <option>Irun</option>
+            <option>Donosti</option>
+            <option>Bilbo</option>
+        </select><br><br>
+        <input type="checkbox" name="kondizioa" id="kondizioak" required><label for="kondizioak">Kondizioak onartzen ditut</label><br><br>
+        <button type="submit">Bidali</button>
+        </form>
+        <button id="erakutsi">Erakutsi datuak</button>
+        <div id="hemen">
+
+        </div>
+
+    </body>
+    <script>
+        const botoia=document.getElementById("erakutsi");
+        
+        const nun = document.getElementById("hemen");
+        botoia.addEventListener('click',()=>{
+            
+            const izena = document.getElementById("izena").value;
+            const adina = document.getElementById("adina").value;
+            const herria = document.getElementById("herria").value;
+            let check="ez da check eman";
+            const baldintza=document.getElementById('kondizioak').checked;
+            if(baldintza){
+                check=" check eman da";
+                
+            }else{
+                check="ez da check eman";
+            }
+          const testu="Izena: "+izena+"<br> Adina: "+adina+" <br>Herria: "+herria+"<br> "+check;
+            nun.innerHTML=testu;
+        })
+    </script>
+</html>

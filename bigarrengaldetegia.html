@@ -9,12 +9,20 @@
     <h1>Erosketa saskia</h1>
     <form id="galdetegia">
         <div id="eremuak">
-            <input type="text" name="galdera">
+            <input id=hau type="text" name="galdera">
         </div>
         <button type="button" id="gehitu">Eremu gehiago gehitu</button>
         <button type="submit">Bidali</button>
     </form>
     <script>
+        const nun =  document.getElementById("eremuak")
+        const botoia = document.getElementById("gehitu");
+        botoia.addEventListener('click',()=>{
+            const gehitua = document.createElement("input");
+            gehitua.type="text";
+            gehitua.name="galdera";
+           nun.appendChild(gehitua);
+        })
     </script>
 </body>
 </html>
