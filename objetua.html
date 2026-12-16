@@ -1,0 +1,69 @@
+<!doctype html>
+<html>
+  <body>
+    <button type="button" id="botoia">Egin klik </button>
+     <div id="eremuak">
+            
+    </div>
+    <script>
+      const liburua={
+          izenburua: "harry potter",
+          egilea:"oier",
+          urtea:2026,
+          irakurrita: false,
+      }
+      console.log(liburua.izenburua);
+      liburua.irakurrita=true;
+      console.log(liburua.irakurrita);
+      liburua.prezioa=20;
+      console.log(liburua.izenburua);
+      console.log(liburua.egilea);
+      console.log(liburua.urtea);
+      console.log(liburua.irakurrita);
+      console.log(liburua.prezioa);
+      console.log(liburua);
+      const produkotak=[
+          {izena:"Monitorea",prezioa:10},
+          {izena:"sagua",prezioa:5},
+          {izena:"teklatua",prezioa:15}
+      ]
+      produkotak.forEach(produkotak => console.log(produkotak.izena+" - "+ produkotak.prezioa))
+      const ikaslea = {
+         izena: "Ane",
+         adina: 20
+         };
+      const jsonTestua = JSON.stringify(ikaslea);
+      console.log(jsonTestua); 
+      const objektuaBerriro = JSON.parse(jsonTestua);
+      console.log(objektuaBerriro.izena); 
+
+      fetch("https://api.chucknorris.io/jokes/random")
+        .then(response => response.json())
+        .then(data => {
+        console.log(data);
+        const paragrafoa =
+        document.createElement("p");
+ 
+        paragrafoa.textContent = data.value;
+ 
+        document.body.appendChild(paragrafoa);
+
+
+    });
+     const nun =  document.getElementById("eremuak")
+    const botoia = document.getElementById("botoia");
+        botoia.addEventListener('click',()=>{
+           
+           fetch("https://api.chucknorris.io/jokes/random")
+           .then(response => response.json())
+           .then(dat => {
+             
+            const par = document.createElement("p");
+            par.textContent = dat.value;
+            document.body.appendChild(par);
+           })
+        })
+
+    </script>
+  </body>
+</html>
